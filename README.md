@@ -98,6 +98,8 @@
 
 ### 📊 GitHub Stats
 
+<img src="https://streak-stats.demolab.com/?user=ChintzRuparel&theme=tokyonight&hide_border=true" height="170"/>
+
 <!-- <img src="https://streak-stats.demolab.com/?user=ChintzRuparel&theme=tokyonight&hide_border=true" height="170"/> -->
 
 <a href="https://chintzruparel.github.io/ChintzRuparel/">
